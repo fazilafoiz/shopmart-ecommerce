@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: '/api' });
+const API = axios.create({ baseURL: 'https://shopmart-backend-vqsm.onrender.com/api' });
 
 API.interceptors.request.use((config) => {
   const userInfo = localStorage.getItem('userInfo');
